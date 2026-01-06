@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Baraa - Coffee Shop</title>
+
+    <!-- Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feather Icons (Library Eksternal) -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- Link ke CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar Start -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <a href="#" class="navbar-logo">Coffee <span>Baraa</span>.</a>
+
+        <div class="navbar-nav">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">Tentang</a>
+          <a href="#menu">Menu</a>
+          <a href="#contact">Kontak</a>
+        </div>
+
+        <div class="navbar-extra">
+          <a href="#" id="search"><i data-feather="search"></i></a>
+          <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+          <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Hero Section Start -->
+    <section class="hero" id="home">
+      <div class="container">
+        <main class="hero-content">
+          <h1>Mari Nikmati Secangkir <span>Kopi</span></h1>
+          <p>
+            Selamat datang di Caffe Baraa, tempat di mana setiap tegukan kopi
+            membawa cerita. Dari aroma yang menggoda hingga suasana yang hangat,
+            kami hadir untuk menemani harimu.
+          </p>
+          <a href="#menu" class="btn">Beli Sekarang</a>
+        </main>
+      </div>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- About Section Start -->
+    <section id="about" class="about reveal">
+      <div class="container">
+        <h2 class="section-title"><span>Tentang </span>Kami</h2>
+
+        <div class="row">
+          <div class="about-content">
+            <h3>Kenapa memilih kopi kami?</h3>
+            <p>
+              Di balik secangkir kopi, ada proses, rasa, dan cinta. Caffe Baraa
+              menyajikan semua itu dalam satu tempat yang nyaman, estetik, dan
+              bikin betah. Kami menggunakan biji kopi pilihan yang dipanggang
+              sempurna untuk menghasilkan cita rasa terbaik.
+            </p>
+            <p>
+              Ngopi gak harus buru-buru! Di Caffe Baraa, kamu bisa santai bareng
+              teman, dengerin musik, atau sekadar menatap jendela sambil
+              menyeruput kopi favoritmu. Suasana modern dan tenang menantimu.
+            </p>
+          </div>
+          <div class="about-img">
+            <img src="img/caffe22.jpg" alt="Tentang Caffe Baraa" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section End -->
+
+    <!-- Menu Section Start -->
+    <section id="menu" class="menu reveal">
+      <div class="container">
+        <h2 class="section-title"><span>Menu</span> Kami</h2>
+        <p class="section-subtitle">
+          Pilihan terbaik untuk menemani harimu, dibuat dengan bahan berkualitas.
+        </p>
+
+        <div class="row">
+          <!-- Menu Item 1 -->
+          <div class="menu-card">
+            <img src="img/menu/Espresso.jpg" alt="Espresso" class="menu-card-img" />
+            <h3 class="menu-card-title">- Espresso -</h3>
+            <p class="menu-card-price">IDR 15K</p>
+          </div>
+
+          <!-- Menu Item 2 -->
+          <div class="menu-card">
+            <img
+              src="img/menu/nathan-dumlao-T5qXJ2VpV6M-unsplash.jpg"
+              alt="Cappuccino"
+              class="menu-card-img"
+            />
+            <h3 class="menu-card-title">- Cappuccino -</h3>
+            <p class="menu-card-price">IDR 18K</p>
+          </div>
+
+          <!-- Menu Item 3 -->
+          <div class="menu-card">
+            <img src="img/menu/Matcha Latte.jpg" alt="Matcha Latte" class="menu-card-img" />
+            <h3 class="menu-card-title">- Matcha Latte -</h3>
+            <p class="menu-card-price">IDR 22K</p>
+          </div>
+
+          <!-- Menu Item 4 -->
+          <div class="menu-card">
+            <img src="img/menu/Red Velvet Cake.jpg" alt="Red Velvet Cake" class="menu-card-img" />
+            <h3 class="menu-card-title">- Red Velvet Cake -</h3>
+            <p class="menu-card-price">IDR 25K</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Menu Section End -->
+
+    <!-- Contact Section Start -->
+    <section id="contact" class="contact reveal">
+      <div class="container">
+        <h2 class="section-title"><span>Kontak </span>Kami</h2>
+        <p class="section-subtitle">
+          Kunjungi lokasi kami atau hubungi kami untuk pemesanan online.
+        </p>
+
+        <div class="row">
+          <!-- Google Maps -->
+          <div class="contact-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.546789012!2d106.759303215!3d-6.172345678!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c2f123456789%3A0xabcdef123456789!2sJakarta%20Barat%2C%20DKI%20Jakarta!5e0!3m2!1sen!2sid!4v1748274651347"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form" action="#">
+            <div class="input-group">
+              <i data-feather="user"></i>
+              <input type="text" placeholder=" Nama Lengkap " required />
+            </div>
+
+            <div class="input-group">
+              <i data-feather="mail"></i>
+              <input type="email" placeholder=" Email Address " required />
+            </div>
+
+            <div class="input-group">
+              <i data-feather="phone"></i>
+              <input type="tel" placeholder=" No Handphone " required />
+            </div>
+
+            <button type="submit" class="btn">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section End -->
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p id="footer-year"></p>
+      </div>
+    </footer>
+
+    <script>
+      // Ambil elemen footer
+      const footerYear = document.getElementById("footer-year");
+      const currentYear = new Date().getFullYear();
+      footerYear.innerHTML = `&copy; ${currentYear} Caffe <span>Baraa</span>. All Rights Reserved.`;
+    </script>
+
+    <!-- Link ke JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
